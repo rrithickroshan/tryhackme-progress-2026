@@ -58,6 +58,23 @@ This repository documents my verified TryHackMe progress, current learning paths
 
 My approach is built on **consistency**: regular daily practice, completing rooms in a structured path order, revisiting weak areas, and documenting progress so improvement is measurable over time. The goal is not only to finish rooms, but to build skills that transfer to real SOC triage and investigation.
 
+
+## TryHackMe RecapMe 2026 — Achievement posts
+
+Every RecapMe 2026 achievement is documented as a separate post in [`achievements/`](achievements/):
+
+1. [RecapMe 2026 — Incident Report](achievements/01-recapme-2026-incident-report.md)
+2. [Blue Team — Defend, Detect, Respond](achievements/02-blue-team-defend-detect-respond.md)
+3. [Unusual Activity Detected](achievements/03-unusual-activity-detected.md) — source `rithickroshanr`, skill alarming
+4. [99 Rooms Cleared in 2026](achievements/04-99-rooms-cleared-in-2026.md)
+5. [Habitat — Linux, Web and Windows](achievements/05-habitat-linux-web-windows.md) — Linux 24 of 68, Web 21, Windows 12
+6. [Signature Move — Vulnerability Analysis](achievements/06-signature-move-vulnerability-analysis.md) — 12%
+7. [Timeline](achievements/07-timeline.md)
+8. [Profile — Level 9 MAGE](achievements/08-profile-level-9-mage.md) — 66-day streak, Gold League, 1,147 league points, 9,457 points, 11 badges
+9. [CVE Alter Ego — Dirty COW](achievements/09-cve-alter-ego-dirty-cow.md)
+10. [Case Summary — SEV 8.4/10](achievements/10-case-summary.md) — top habitat Linux
+11. [Recommendation — Linux PrivEsc Arena](achievements/11-recommendation-linux-privesc-arena.md) — not started
+
 ## Current focus
 
 1. Complete **Linux Fundamentals 1–3**.
